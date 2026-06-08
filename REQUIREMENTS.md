@@ -1,6 +1,8 @@
 # Recurring Balance Calculator
 
-> You have about **30 minutes**. Focus on **Required** first. Think aloud and ask questions. You may use React docs or MDN.
+> You have about **30 minutes**. Focus on **Required** first — you do **not** need to finish everything. We care most about your **thinking process**: talk through your approach, tradeoffs, and questions as you work.
+>
+> **Docs & lookup:** React docs, MDN, and Google are fine for **syntax, APIs, and library usage** (e.g. date handling, `useState`, `localStorage`). Please do **not** search for full solutions or step-by-step guides for this exercise.
 
 ## Context
 
