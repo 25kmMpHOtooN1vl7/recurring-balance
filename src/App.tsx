@@ -9,11 +9,13 @@ export default function App() {
   return (
     <main>
       <h1>Recurring Balance</h1>
-      <p className="subtitle">Track recurring incomes and bills, then check your balance on any date.</p>
+      <p className="subtitle">
+        Part 1: build the in-memory app. Part 2: persist with localStorage.
+      </p>
 
       <div className="storage-bar">
         <span>
-          Data stored in localStorage key <code>{STORAGE_KEY}</code>
+          Part 2 uses localStorage key <code>{STORAGE_KEY}</code>
         </span>
         <button type="button" className="btn btn-danger" onClick={handleClearStorage}>
           Clear all data
